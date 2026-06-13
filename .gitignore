@@ -1,0 +1,12 @@
+# Ignore node modules
+/node_modules/
+**/node_modules/
+
+# Ignore deploy backups created by deploy script
+/packages/server/backup_deploy_*
+**/backup_deploy_*
+
+# Editor/OS files
+.vscode/
+.DS_Store
+.idea/
